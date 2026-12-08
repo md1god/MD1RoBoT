@@ -1,0 +1,20 @@
+# Jupyter / Colab checkpoints and caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Reference voice audio is never committed (see README privacy note):
+# voices are uploaded locally in Colab sessions only.
+data/voices/
+*.wav
+*.mp3
+*.opus
+
+# OS noise
+.DS_Store
+Thumbs.db
