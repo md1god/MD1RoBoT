@@ -2,6 +2,9 @@ name: CI failure recovery
 
 on:
   workflow_run:
+    workflows:
+      - "Voice-Project.yml"
+      - "repository-maintenance-trigger.yml"
     types: [completed]
 
 permissions:
