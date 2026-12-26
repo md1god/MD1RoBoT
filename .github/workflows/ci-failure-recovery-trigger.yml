@@ -1,10 +1,7 @@
 name: CI failure recovery
 
 on:
-  workflow_run: # zizmor: ignore[dangerous-triggers] -- no PR checkout or code execution; reads workflow-run metadata only and performs bounded infrastructure recovery.
-    workflows:
-      - "Voice Project Update Notification"
-      - "Repository maintenance"
+  workflow_run:
     types: [completed]
 
 permissions:
